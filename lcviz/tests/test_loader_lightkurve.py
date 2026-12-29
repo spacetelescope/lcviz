@@ -8,7 +8,7 @@ def test_lightkurve_source_input_without_viewers(deconfigged_helper):
     resolver = deconfigged_helper.loaders['lightkurve']._obj
 
     assert resolver.viewer.labels == []
-    assert resolver.search_input.labels == ['Source']
+    assert resolver.search_input.labels == ['Source', 'Metadata']
     assert resolver.search_input.selected == 'Source'
 
     queried_coords = []
